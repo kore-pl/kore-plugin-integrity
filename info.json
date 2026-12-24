@@ -1,7 +1,7 @@
 {
   "id": "integrity",
   "name": "关键文件完整性插件",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "protocol": "kore.plugin.v1",
   "lifecycle": "lazy",
   "depth_level": "basic",
@@ -21,7 +21,7 @@
     "integrity.schedule.get": "system:read"
   },
   "triggers": [],
-  "requires_kore": ">=0.1.0 <0.2.0",
+  "requires_kore": ">=0.1.0 <0.3.0",
   "resources": {
     "memory_mb": 6,
     "cpu_quota": "10%",
@@ -32,5 +32,5 @@
   "scenario_tags": [
     "sec"
   ],
-  "size_bytes": 1470611
+  "size_bytes": 1476184
 }
